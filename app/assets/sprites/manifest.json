@@ -1,0 +1,242 @@
+{
+  "assets": {
+    "neem_pad_0": {
+      "width": 260,
+      "height": 186,
+      "lut": true,
+      "color_file": "color/neem_pad_0.png",
+      "lut_file": "lut/neem_pad_0.png"
+    },
+    "neem_pad_1": {
+      "width": 260,
+      "height": 186,
+      "lut": true,
+      "color_file": "color/neem_pad_1.png",
+      "lut_file": "lut/neem_pad_1.png"
+    },
+    "neem_pad_2": {
+      "width": 260,
+      "height": 186,
+      "lut": true,
+      "color_file": "color/neem_pad_2.png",
+      "lut_file": "lut/neem_pad_2.png"
+    },
+    "neem_pad_3": {
+      "width": 260,
+      "height": 196,
+      "lut": true,
+      "color_file": "color/neem_pad_3.png",
+      "lut_file": "lut/neem_pad_3.png"
+    },
+    "neem_pad_4": {
+      "width": 240,
+      "height": 186,
+      "lut": true,
+      "color_file": "color/neem_pad_4.png",
+      "lut_file": "lut/neem_pad_4.png"
+    },
+    "banyan_pad_0": {
+      "width": 280,
+      "height": 186,
+      "lut": true,
+      "color_file": "color/banyan_pad_0.png",
+      "lut_file": "lut/banyan_pad_0.png"
+    },
+    "banyan_pad_1": {
+      "width": 280,
+      "height": 186,
+      "lut": true,
+      "color_file": "color/banyan_pad_1.png",
+      "lut_file": "lut/banyan_pad_1.png"
+    },
+    "banyan_pad_2": {
+      "width": 280,
+      "height": 186,
+      "lut": true,
+      "color_file": "color/banyan_pad_2.png",
+      "lut_file": "lut/banyan_pad_2.png"
+    },
+    "banyan_pad_3": {
+      "width": 310,
+      "height": 176,
+      "lut": true,
+      "color_file": "color/banyan_pad_3.png",
+      "lut_file": "lut/banyan_pad_3.png"
+    },
+    "banyan_pad_4": {
+      "width": 260,
+      "height": 186,
+      "lut": true,
+      "color_file": "color/banyan_pad_4.png",
+      "lut_file": "lut/banyan_pad_4.png"
+    },
+    "bonsai_pad_0": {
+      "width": 280,
+      "height": 162,
+      "lut": true,
+      "color_file": "color/bonsai_pad_0.png",
+      "lut_file": "lut/bonsai_pad_0.png"
+    },
+    "bonsai_pad_1": {
+      "width": 280,
+      "height": 162,
+      "lut": true,
+      "color_file": "color/bonsai_pad_1.png",
+      "lut_file": "lut/bonsai_pad_1.png"
+    },
+    "bonsai_pad_2": {
+      "width": 280,
+      "height": 162,
+      "lut": true,
+      "color_file": "color/bonsai_pad_2.png",
+      "lut_file": "lut/bonsai_pad_2.png"
+    },
+    "bonsai_pad_3": {
+      "width": 300,
+      "height": 158,
+      "lut": true,
+      "color_file": "color/bonsai_pad_3.png",
+      "lut_file": "lut/bonsai_pad_3.png"
+    },
+    "bonsai_pad_4": {
+      "width": 236,
+      "height": 146,
+      "lut": true,
+      "color_file": "color/bonsai_pad_4.png",
+      "lut_file": "lut/bonsai_pad_4.png"
+    },
+    "bamboo_fan_L": {
+      "width": 200,
+      "height": 160,
+      "lut": true,
+      "color_file": "color/bamboo_fan_L.png",
+      "lut_file": "lut/bamboo_fan_L.png"
+    },
+    "bamboo_fan_R": {
+      "width": 200,
+      "height": 160,
+      "lut": true,
+      "color_file": "color/bamboo_fan_R.png",
+      "lut_file": "lut/bamboo_fan_R.png"
+    },
+    "bamboo_fan_L_lush": {
+      "width": 244,
+      "height": 192,
+      "lut": true,
+      "color_file": "color/bamboo_fan_L_lush.png",
+      "lut_file": "lut/bamboo_fan_L_lush.png"
+    },
+    "bamboo_fan_R_lush": {
+      "width": 244,
+      "height": 192,
+      "lut": true,
+      "color_file": "color/bamboo_fan_R_lush.png",
+      "lut_file": "lut/bamboo_fan_R_lush.png"
+    },
+    "bamboo_plume_top": {
+      "width": 220,
+      "height": 184,
+      "lut": true,
+      "color_file": "color/bamboo_plume_top.png",
+      "lut_file": "lut/bamboo_plume_top.png"
+    },
+    "bamboo_shoot": {
+      "width": 96,
+      "height": 148,
+      "lut": false,
+      "color_file": "color/bamboo_shoot.png",
+      "lut_file": null
+    },
+    "seedling_sprout": {
+      "width": 136,
+      "height": 106,
+      "lut": true,
+      "color_file": "color/seedling_sprout.png",
+      "lut_file": "lut/seedling_sprout.png"
+    },
+    "moss_tuft_0": {
+      "width": 140,
+      "height": 84,
+      "lut": true,
+      "color_file": "color/moss_tuft_0.png",
+      "lut_file": "lut/moss_tuft_0.png"
+    },
+    "moss_tuft_1": {
+      "width": 140,
+      "height": 84,
+      "lut": true,
+      "color_file": "color/moss_tuft_1.png",
+      "lut_file": "lut/moss_tuft_1.png"
+    },
+    "leaf_neem": {
+      "width": 64,
+      "height": 48,
+      "lut": true,
+      "color_file": "color/leaf_neem.png",
+      "lut_file": "lut/leaf_neem.png"
+    },
+    "leaf_banyan": {
+      "width": 64,
+      "height": 52,
+      "lut": true,
+      "color_file": "color/leaf_banyan.png",
+      "lut_file": "lut/leaf_banyan.png"
+    },
+    "leaf_bonsai": {
+      "width": 64,
+      "height": 44,
+      "lut": true,
+      "color_file": "color/leaf_bonsai.png",
+      "lut_file": "lut/leaf_bonsai.png"
+    },
+    "leaf_bamboo": {
+      "width": 72,
+      "height": 40,
+      "lut": true,
+      "color_file": "color/leaf_bamboo.png",
+      "lut_file": "lut/leaf_bamboo.png"
+    },
+    "bloom_neem": {
+      "width": 104,
+      "height": 104,
+      "lut": false,
+      "color_file": "color/bloom_neem.png",
+      "lut_file": null
+    },
+    "bloom_banyan": {
+      "width": 104,
+      "height": 104,
+      "lut": false,
+      "color_file": "color/bloom_banyan.png",
+      "lut_file": null
+    },
+    "bloom_bonsai": {
+      "width": 104,
+      "height": 104,
+      "lut": false,
+      "color_file": "color/bloom_bonsai.png",
+      "lut_file": null
+    },
+    "bloom_bamboo": {
+      "width": 104,
+      "height": 104,
+      "lut": false,
+      "color_file": "color/bloom_bamboo.png",
+      "lut_file": null
+    },
+    "scar_callus": {
+      "width": 88,
+      "height": 136,
+      "lut": false,
+      "color_file": "color/scar_callus.png",
+      "lut_file": null
+    },
+    "scar_callus_old": {
+      "width": 88,
+      "height": 136,
+      "lut": false,
+      "color_file": "color/scar_callus_old.png",
+      "lut_file": null
+    }
+  }
+}

@@ -1,0 +1,42 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Dart / Flutter
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+.metadata
+.widget_preview/
+build/
+pubspec_overrides.yaml
+packages/*/pubspec.lock
+.flutter-plugins
+.flutter-plugins-dependencies
+coverage/
+app.*.symbols
+app.*.map.json
+*.iml
+.idea/
+app/android/.gradle/
+app/android/local.properties
+app/android/key.properties
+*.jks
+*.keystore
+
+# Render output
+out/
+
+# Personal data: never commit
+private/
+*.docx
+*.sqlite
+*.db
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json

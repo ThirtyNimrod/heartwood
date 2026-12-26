@@ -1,0 +1,48 @@
+name: heartwood
+description: >-
+  Heartwood: an offline quit-smoking companion that shows recovery as a living tree.
+version: 0.1.0+1
+publish_to: none
+
+environment:
+  sdk: ^3.5.0
+  flutter: ">=3.24.0"
+
+dependencies:
+  archive: ^3.6.1
+  cryptography: ^2.7.0
+  flutter:
+    sdk: flutter
+  flutter_local_notifications: ^18.0.1
+  flutter_secure_storage: ^9.2.0
+  heartwood_engine:
+    path: ../packages/heartwood_engine
+  home_widget: ^0.7.0
+  path_provider: ^2.1.0
+  share_plus: ^10.1.4
+  sqlcipher_flutter_libs: ^0.6.0
+  sqlite3: ^2.4.0
+  timezone: ^0.10.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sprites/
+  shaders:
+    - shaders/botanical_lut.frag
+  fonts:
+    - family: Manrope
+      fonts:
+        - asset: assets/fonts/Manrope-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Manrope-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Manrope-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Manrope-Bold.ttf
+          weight: 700
